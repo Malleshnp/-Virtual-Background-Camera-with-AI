@@ -41,7 +41,3 @@ This project allows you to replace your webcam background with **solid colors, b
   - Sliders for background intensity and blur strength  
   - File dialogs to upload custom image/video backgrounds  
 
----
-
-## 📂 Project Structure
-
